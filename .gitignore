@@ -1,0 +1,13 @@
+/intermediate/
+/out/
+/oem
+_ReSharper.*
+*.suo
+*.user
+obj/
+/src/*/bin
+.sync
+.idea
+/bin/packages
+/build/ApiKey.targets
+.vs
